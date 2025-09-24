@@ -1,0 +1,14 @@
+a{
+    text-decoration: none;
+    color: blueviolet;
+}
+li{
+    list-style: none;
+    width: 50px;
+    padding-left: 100px;
+}
+ul{
+    width: 100px;
+    height: 100px;
+    display: flex;
+}

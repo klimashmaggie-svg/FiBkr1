@@ -9,28 +9,55 @@
 </head>
 
 <body>
-    <div class="page-container">
-        <header class="header"> <!-- Было: <div class="header"> -->
-            <h1>Практические занятия</h1> <!-- Добавили заголовок для семантики -->
+    <div class="page">
+        <header class="header">
+            <h1 class="header__title">Практические занятия</h1>
         </header>
-        <div class="nav">
-            <ul class="nav-list">
-                <li class="nav-item"><a class="nav-link" href="../index.html">Главная</a></li>
-                <li class="nav-item"><a class="nav-link" href="news.html">Новости</a></li>
-                <li class="nav-item"><a class="nav-link" href="practices.html">Практики</a></li>
-                <li class="nav-item"><a class="nav-link" href="goods.html">Товары</a></li>
-                <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+        
+        <nav class="nav">
+            <ul class="nav__list">
+                <li class="nav__item">
+                    <a class="nav__link" href="../index.html">Главная</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="news.html">Новости</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link nav__link--active" href="practices.html">Практики</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="goods.html">Товары</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="contacts.html">Контакты</a>
+                </li>
             </ul>
-        </div>
-        <div class="content">
-            <ul class="u">
-                <li>Занятие волейболом</li>
-                <li>Занятия в унике</li>
-                <li>Работа</li>
-                <li>Отдых</li>
-            </ul>
-        </div>
-        <div class="footer">Футер</div>   
+        </nav>
+        
+        <main class="content">
+            <section class="practices">
+                <ul class="practices__list">
+                    <li class="practices__item">
+                        <span class="practices__text">Занятие волейболом</span>
+                    </li>
+                    <li class="practices__item">
+                        <span class="practices__text">Занятия в унике</span>
+                    </li>
+                    <li class="practices__item">
+                        <span class="practices__text">Работа</span>
+                    </li>
+                    <li class="practices__item">
+                        <span class="practices__text">Отдых</span>
+                    </li>
+                </ul>
+            </section>
+        </main>
+        
+        <footer class="footer">
+            <div class="footer__content">
+                <p class="footer__text">Футер</p>
+            </div>
+        </footer>
     </div>
 </body>
 

@@ -9,39 +9,57 @@
 </head>
 
 <body>
-    <div class="page-container">
-        <header class="header"> <!-- Было: <div class="header"> -->
-            <h1>Товары</h1> <!-- Добавили заголовок для семантики -->
+    <div class="page">
+        <header class="header">
+            <h1 class="header__title">Товары</h1>
         </header>
-        <div class="nav">
-            <ul class="nav-list">
-                <li class="nav-item"><a class="nav-link" href="../index.html">Главная</a></li>
-                <li class="nav-item"><a class="nav-link" href="news.html">Новости</a></li>
-                <li class="nav-item"><a class="nav-link" href="practices.html">Практики</a></li>
-                <li class="nav-item"><a class="nav-link" href="goods.html">Товары</a></li>
-                <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+        
+        <nav class="nav">
+            <ul class="nav__list">
+                <li class="nav__item">
+                    <a class="nav__link" href="../index.html">Главная</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="news.html">Новости</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="practices.html">Практики</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link nav__link--active" href="goods.html">Товары</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="contacts.html">Контакты</a>
+                </li>
             </ul>
-        </div>
-        <div class="content">
-            <h2>Наши товары:</h2>
-
-            <div class="t">
-                <div class="l">
-                    <img class="profile-photo" src="../img/goods1.jpg" alt="">
-                    <p class="c">Первый товар</p>
+        </nav>
+        
+        <main class="content">
+            <section class="goods">
+                <h2 class="goods__title">Наши товары:</h2>
+                
+                <div class="goods__list">
+                    <div class="goods__item">
+                        <img class="goods__image" src="../img/goods1.jpg" alt="Первый товар">
+                        <p class="goods__name">Первый товар</p>
+                    </div>
+                    <div class="goods__item">
+                        <img class="goods__image" src="../img/goods2.jpg" alt="Второй товар">
+                        <p class="goods__name">Второй товар</p>
+                    </div>
+                    <div class="goods__item">
+                        <img class="goods__image" src="../img/goods3.jpg" alt="Третий товар">
+                        <p class="goods__name">Третий товар</p>
+                    </div>
                 </div>
-                <div class="l">
-                    <img class="profile-photo" src="../img/goods2.jpg" alt="">
-                    <p class="c">Второй товар</p>
-                </div>
-                <div class="l">
-                    <img class="profile-photo" src="../img/goods3.jpg" alt="">
-                    <p class="c">Третий товар</p>
-                </div>
-
+            </section>
+        </main>
+        
+        <footer class="footer">
+            <div class="footer__content">
+                <p class="footer__text">Футер</p>
             </div>
-        </div>
-        <div class="footer">Футер</div>   
+        </footer>
     </div>
 </body>
 
